@@ -2,6 +2,8 @@
 **`\dt`** - list tables  
 **`\dn`** - list schemas  
 **`SHOW search_path;`** - display current schema  
-**```sql
+**
+```sql
 SET search_path to myschema, public;
-```** - set schema(s)  
+```
+** - set schema(s)  
