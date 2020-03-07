@@ -2,4 +2,5 @@
 `\dt` - list tables  
 `\dn` - list schemas  
 `SHOW search_path;` - display current schema  
-`SET search_path to myschema, public;` - set schema(s)  
+`SET search_path to myschema, public;` - set schema(s)
+`$ find ./*.sql -exec psql -U _user_ -d _database_ -f {} \;` - execute all sql files in directory
